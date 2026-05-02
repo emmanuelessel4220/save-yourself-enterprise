@@ -101,11 +101,11 @@ st.markdown('<div class="subtitle">Smart Contraceptive Ordering System</div>', u
 products = {
     "Male":{
         "Kiss Condom":10,"Fiesta Condom":20,"Dragon Condom":30,
-        "Afrodezia Tiger":10,"Dragon Spray":80,"Red Sun":10
+        " Tiger":10,"Dragon Spray":80,"Red Sun":10
     },
     "Female":{
         "Diaphragm":10,"Lydia Emergency":20,"Postinor 2":10,
-        "Levon 2":50,"Secure Daily":7,"Lydia Daily":10
+        "Levon 2":15,"Secure Daily":7,"Lydia Daily":10
     }
 }
 
